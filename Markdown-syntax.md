@@ -4,12 +4,14 @@
 - headlines (section name): `## ` at start of the line
 - new line: double `Enter`
 - link: [display text](url)
-- images: 
-````{figure} ./path/to/figure.jpg`
-`:height: `
+- images:
+````
+```{figure} ./path/to/figure.jpg
+:height:
 
-`caption`
-`````
+caption
+```
+````
 - example:
 ````{admonition} Title`
 `:class: tip`
@@ -19,7 +21,7 @@
 ````{admonition} Title`
 `:class: note`
 `text`
-`````
+```
 - warning:
 ````{admonition} Title`
 `:class: warning`
