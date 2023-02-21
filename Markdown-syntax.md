@@ -33,3 +33,5 @@ text
 text
 ```
 ````
+
+[Further reading](https://jupyterbook.org/en/stable/reference/cheatsheet.html)
