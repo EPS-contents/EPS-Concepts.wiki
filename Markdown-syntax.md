@@ -20,12 +20,14 @@ text
 ```
 ````
 - note:
+````
 ```{admonition} Title
 :class: note
 text
 ```
 ````
 - warning:
+````
 ```{admonition} Title
 :class: warning
 text
