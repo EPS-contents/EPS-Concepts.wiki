@@ -3,7 +3,7 @@
 - document title (chapter name): first line of the file, followed by multiple `=` in the next line
 - headlines (section name): `## ` at start of the line
 - new line: double `Enter`
-- link: [display text](url)
+- link: `[display text](url)`
 - images:
 ````
 ```{figure} ./path/to/figure.jpg
@@ -13,17 +13,21 @@ caption
 ```
 ````
 - example:
-````{admonition} Title`
-`:class: tip`
-`text`
-`````
-- note:
-````{admonition} Title`
-`:class: note`
-`text`
+````
+```{admonition} Title
+:class: tip
+text
 ```
+````
+- note:
+```{admonition} Title
+:class: note
+text
+```
+````
 - warning:
-````{admonition} Title`
-`:class: warning`
-`text`
-`````
+```{admonition} Title
+:class: warning
+text
+```
+````
